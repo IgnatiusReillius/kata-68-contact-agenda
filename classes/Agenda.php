@@ -20,7 +20,6 @@
             $newSurname = $this->introducingString(self::ASK_NEW_SURNAME);
             $newPhone = $this->introducingPhone();
             $newEmail = $this->introducingEmail();
-            // echo $newName . " " . $newSurname . " " . $newPhone . " " . $newEmail . PHP_EOL;
             
             $newContact = new Contact($newName, $newSurname, $newPhone, $newEmail);
             
@@ -28,7 +27,6 @@
         }
 
         public function addContact(Contact $contact) : void {
-            // $this->contacts[] =  $contact;
 
             $this->contacts[] =  [
                         'index' => count($this->contacts),
@@ -110,7 +108,6 @@
                 echo "Contactos actuales en tu agenda:" . PHP_EOL; 
             }
             
-            // $index = 0;
             foreach($contactsToShow as $index => $contact) {
                 echo "Contacto nº " . ($index+1) . ":" . PHP_EOL;
                 echo "\t" . $contact["contact"]->getName() . " " . $contact["contact"]->getSurname() . PHP_EOL;
